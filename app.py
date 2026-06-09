@@ -223,5 +223,3 @@ col4.metric("Total Revenue (Filtered Items)", f"RM {inv_total_revenue:,.2f}")
 col5.metric("Total Units Sold (Filtered Items)", f"{int(inv_total_units):,}")
 col6.metric("Avg Selling Price (Filtered Items)", f"RM {inv_avg_price:,.2f}")
 
-st.subheader("Filtered Inventory Data Table")
-st.dataframe(filtered_inventory, use_container_width=True)
