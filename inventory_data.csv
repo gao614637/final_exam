@@ -1,0 +1,51 @@
+product_name,category,stock_quantity,last_updated
+Laptop,Electronics,11,2026-05-17
+Smartphone,Electronics,66,2026-05-03
+Tablet,Electronics,69,2026-05-27
+Headphones,Electronics,9,2026-05-02
+Smartwatch,Electronics,67,2026-05-30
+Camera,Electronics,25,2026-05-30
+Monitor,Electronics,78,2026-05-30
+Keyboard,Electronics,88,2026-05-05
+Mouse,Electronics,32,2026-05-20
+Speaker,Electronics,17,2026-05-02
+T-Shirt,Clothing,5,2026-05-14
+Jeans,Clothing,78,2026-05-31
+Jacket,Clothing,81,2026-05-30
+Sneakers,Clothing,55,2026-05-11
+Dress,Clothing,76,2026-05-14
+Shorts,Clothing,68,2026-05-22
+Socks,Clothing,35,2026-05-26
+Hat,Clothing,87,2026-05-10
+Scarf,Clothing,42,2026-05-25
+Gloves,Clothing,35,2026-05-20
+Blender,Home & Kitchen,12,2026-05-12
+Toaster,Home & Kitchen,40,2026-05-18
+Coffee Maker,Home & Kitchen,42,2026-05-03
+Vacuum,Home & Kitchen,98,2026-05-03
+Microwave,Home & Kitchen,11,2026-06-01
+Pots Set,Home & Kitchen,60,2026-05-13
+Knives Set,Home & Kitchen,74,2026-05-29
+Bed Sheets,Home & Kitchen,11,2026-05-15
+Towels,Home & Kitchen,29,2026-05-16
+Lamp,Home & Kitchen,35,2026-05-28
+Yoga Mat,Sports,3,2026-05-04
+Dumbbells,Sports,33,2026-05-21
+Tennis Racket,Sports,38,2026-05-27
+Football,Sports,58,2026-05-06
+Basketball,Sports,71,2026-05-10
+Running Shoes,Sports,40,2026-05-13
+Bicycle Helmet,Sports,85,2026-05-16
+Water Bottle,Sports,3,2026-05-11
+Resistance Bands,Sports,72,2026-05-23
+Jump Rope,Sports,86,2026-05-29
+Fiction Novel,Books,6,2026-05-29
+Biography,Books,15,2026-05-09
+Cookbook,Books,72,2026-05-28
+Science Textbook,Books,36,2026-05-23
+History Book,Books,79,2026-05-26
+Self-Help Book,Books,93,2026-05-22
+Children Book,Books,28,2026-05-11
+Comic Book,Books,83,2026-05-05
+Art Book,Books,35,2026-05-16
+Travel Guide,Books,64,2026-05-24

@@ -1,0 +1,51 @@
+product_name,category,quantity_sold,unit_price,date_of_sale
+Socks,Clothing,2,33.05,2025-01-03
+Smartwatch,Electronics,14,279.33,2025-01-04
+Jump Rope,Sports,15,110.53,2025-01-12
+Resistance Bands,Sports,4,19.61,2025-01-16
+Smartphone,Electronics,7,387.36,2025-01-28
+Mouse,Electronics,3,906.21,2025-02-02
+Knives Set,Home & Kitchen,14,150.77,2025-02-25
+Science Textbook,Books,11,42.93,2025-02-27
+Art Book,Books,2,38.66,2025-02-28
+Sneakers,Clothing,10,40.48,2025-03-01
+Science Textbook,Books,1,8.19,2025-03-02
+T-Shirt,Clothing,11,66.16,2025-03-09
+Jeans,Clothing,2,130.35,2025-03-14
+Tennis Racket,Sports,9,97.9,2025-03-19
+T-Shirt,Clothing,8,132.92,2025-03-22
+Towels,Home & Kitchen,6,162.15,2025-04-19
+Laptop,Electronics,13,1105.91,2025-04-22
+Comic Book,Books,3,39.01,2025-04-23
+History Book,Books,2,37.84,2025-05-08
+Keyboard,Electronics,3,1468.08,2025-05-09
+Children Book,Books,12,14.87,2025-05-22
+Laptop,Electronics,9,405.09,2025-05-23
+Sneakers,Clothing,7,85.08,2025-05-24
+History Book,Books,1,39.15,2025-06-13
+Dress,Clothing,3,95.28,2025-06-25
+Science Textbook,Books,9,35.1,2025-08-08
+Science Textbook,Books,3,7.06,2025-08-22
+Jeans,Clothing,11,12.94,2025-08-24
+Cookbook,Books,19,30.93,2025-09-06
+Water Bottle,Sports,5,60.33,2025-09-10
+Bed Sheets,Home & Kitchen,17,146.42,2025-09-11
+Science Textbook,Books,6,25.8,2025-10-04
+Yoga Mat,Sports,4,186.53,2025-11-11
+Scarf,Clothing,17,138.59,2025-11-28
+Running Shoes,Sports,9,39.54,2025-12-11
+Mouse,Electronics,9,1164.47,2025-12-15
+Smartphone,Electronics,13,190.24,2025-12-19
+Bed Sheets,Home & Kitchen,12,65.54,2025-12-30
+Dumbbells,Sports,18,65.7,2026-01-06
+Towels,Home & Kitchen,20,75.7,2026-01-18
+Toaster,Home & Kitchen,8,262.62,2026-01-25
+Jacket,Clothing,14,93.5,2026-01-30
+Scarf,Clothing,7,109.81,2026-02-13
+Hat,Clothing,18,33.12,2026-03-10
+Art Book,Books,9,38.62,2026-03-15
+Bicycle Helmet,Sports,7,27.92,2026-03-18
+Science Textbook,Books,18,23.88,2026-04-05
+Headphones,Electronics,6,639.3,2026-05-08
+Basketball,Sports,15,64.2,2026-05-14
+Gloves,Clothing,11,39.77,2026-05-27
